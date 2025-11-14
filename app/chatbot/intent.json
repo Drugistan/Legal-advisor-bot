@@ -1,0 +1,10 @@
+{
+  "intents": [
+    "contract_rights",
+    "terminate_employee",
+    "register_company",
+    "general_legal_question",
+    "divorce",
+    "off_topic"
+  ]
+}
